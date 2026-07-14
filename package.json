@@ -1,0 +1,22 @@
+{
+  "name": "thunder-elite-league-web-bot",
+  "version": "1.0.0",
+  "description": "Web y bot Discord de Thunder Elite League",
+  "main": "index.js",
+  "scripts": {
+    "web": "node server.js",
+    "bot": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "start": "node start-all.js",
+    "verify": "node verify-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.1"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  }
+}
